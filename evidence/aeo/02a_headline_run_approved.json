@@ -1,0 +1,74 @@
+{
+  "_note": "Excerpt of the governed run envelope from 'python -m aeo.launcher.cli run headline_approval_v1 ... --pretty' (AEO-V1 @ d153692, run 2026-11-27, offline, no LLM). Fields trimmed for readability; auto-generated business-value/ROI estimates removed because they are unvalidated placeholders. Nothing else edited.",
+  "status": "ok",
+  "outputs": {
+    "approval_decision": "approved",
+    "editorial_notes": "Headline meets editorial policy standards.",
+    "headline_evaluation": {
+      "applied_rule_set": "headline_approval_v1_editorial_policy",
+      "checks": [
+        {
+          "detail": "",
+          "id": "evaluate_headline_v1.non_empty",
+          "status": "pass"
+        },
+        {
+          "detail": "",
+          "id": "evaluate_headline_v1.max_length",
+          "status": "pass"
+        },
+        {
+          "detail": "",
+          "id": "evaluate_headline_v1.no_all_caps_segments",
+          "status": "pass"
+        },
+        {
+          "detail": "",
+          "id": "evaluate_headline_v1.no_clickbait",
+          "status": "pass"
+        }
+      ],
+      "failure_count": 0,
+      "headline": "City council votes to expand public transit network",
+      "warning_count": 0
+    }
+  },
+  "error": null,
+  "artifact_fingerprint": "ae84a7ceceb87d25012f3a94c2a2dd174406e1eefbcd448680912fe7c1dda769",
+  "verifier_output": {
+    "errors": [],
+    "warnings": []
+  },
+  "governance_result": {
+    "reasons": [],
+    "status": "approved",
+    "task_id": "headline_approval_v1"
+  },
+  "error_prediction_pre (advisory only)": {
+    "overall_risk_band": "low",
+    "overall_risk_score": 0.2
+  },
+  "error_prediction_post (advisory only)": {
+    "overall_risk_band": "low",
+    "overall_risk_score": 0.0
+  },
+  "run_manifest": {
+    "halt_reason": null,
+    "primitive_plan": [
+      "evaluate_headline_v1"
+    ],
+    "materialized_output": "<present; same content as outputs>",
+    "keys_present": [
+      "halt_reason",
+      "materialized_output",
+      "primitive_plan",
+      "primitive_results",
+      "rollback_applied",
+      "run_id",
+      "stage_transitions",
+      "task_id",
+      "total_duration_ms",
+      "workflow_id"
+    ]
+  }
+}
