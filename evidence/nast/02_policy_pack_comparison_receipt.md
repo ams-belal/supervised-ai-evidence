@@ -1,6 +1,6 @@
-<!-- Generated 2026-11-27 in a clean clone of the NAST repo (commit fc987f0) with:
-     python -m nast.operator.report compare --left <newsroom_a> --right newsroom_b --case source_clearance_gap
-     Offline, no model calls. Sanitization: one of the two repository policy-pack target names was replaced with "Newsroom A" / "newsroom_a" (identifiers renamed consistently). Nothing else edited. Fingerprints refer to the un-renamed original run. Both targets are configuration examples; neither represents a customer deployment. -->
+> **Provenance.** Generated 2026-11-27 in a clean clone of the NAST repository (commit `fc987f0`) with
+> `python -m nast.operator.report compare --left <newsroom_a> --right newsroom_b --case source_clearance_gap`.
+> Offline, no model calls. One of the two repository policy-pack target names was replaced with "Newsroom A" / `newsroom_a` (identifiers renamed consistently); nothing else was edited. Fingerprints refer to the un-renamed original run. Both targets are configuration examples; neither represents a customer deployment.
 
 # Translation Supervision Comparative Report
 
