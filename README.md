@@ -18,6 +18,7 @@ evidence/
     02a_headline_run_approved.json     governed run trace, approved
     02b_headline_run_blocked.json      governed run trace, blocked by rule ID
     03_test_run_2026-11-27.md          fresh test run + previously recorded results
+    03_test_run_2026-12-02.md          full-suite re-run, every failure classified
   nast/
     01_supervision_controls_code.md    verbatim code excerpts + the tests that pin them
     02_policy_pack_comparison_receipt.md  same case, two policy packs: block vs escalate

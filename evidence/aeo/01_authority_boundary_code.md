@@ -2,6 +2,8 @@
 
 These are short excerpts, copied verbatim from the AEO-V1 repository at commit `d153692` (private repo). Line numbers refer to that commit. A `[...]` marks omitted lines.
 
+"Constitutional" in these names (`ConstitutionalViolation`, `LAW_1_…`, the constitutional tests) refers to a small numbered set of always-on rules that implementation work is not allowed to edit. It is a naming convention in the code, not a legal claim.
+
 ## 1. One stage holds blocking authority
 
 The pipeline declares six stages. Five are `observer` stages. Only `verify_post` is `blocking`, and only it may write governance or decision state.
