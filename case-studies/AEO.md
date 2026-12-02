@@ -57,8 +57,9 @@ Where it does **not** fail closed (the same file, §8):
 These were re-run on 2026-11-27 on a clean clone, offline ([record](../evidence/aeo/03_test_run_2026-11-27.md)).
 
 - **Governance subset: 131 of 133 passed.** All 8 constitutional tests passed, along with all stage-contract (27), determinism (31) and enforcement-gate (8) tests.
-- **The 2 failures are disclosed and classified as stale test assertions.** Both check that a workflow uses its validated spec when the file changes between reads. The observed behaviour is correct: the validated spec is used and the drifted read is not. The assertion fails because it expects an exact match, and the runtime now adds metadata fields. These tests remain red and unfixed; the diagnosis was confirmed again on 2026-12-02.
+- **The 2 failures are disclosed and classified as stale test assertions.** Both check that a workflow uses its validated spec when the file changes between reads. The observed behaviour is correct: the validated spec is used and the drifted read is not. The assertion fails because it expects an exact match, and the runtime now adds metadata fields. The diagnosis was confirmed again on 2026-12-02, and both tests were fixed that day (see below).
 - **Full suite, re-run on 2026-12-02: 1,287 passed, 15 failed** (counting 7 tests that fail only when the test helpers cannot find the virtualenv). Of the 15: 5 are stale tests (the 2 above and 3 dated against the change they missed), 3 are likely stale, 1 is a disagreement between a governance predicate and its contract test, and 6 are not yet classified ([record](../evidence/aeo/03_test_run_2026-12-02.md)). An independent audit on 2026-09-05 recorded 1,278 passed and 24 failed.
+- **All 15 resolved the same day in commit `e6ae160`: full suite 1,302 passed, 0 failed.** Most were stale tests, fixed by updating the tests. Two fixes changed behaviour: the governance check `non_empty` now rejects values of the wrong type, and the default demo now supplies the inputs its governance rules require. Each cause is in the [record](../evidence/aeo/03_test_run_2026-12-02.md#follow-up-fixed-at-e6ae160).
 
 ## Limitations
 
